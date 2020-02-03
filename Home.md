@@ -1,1 +1,8 @@
+# Problem definition
+## Need statement:Due to the lack of labour ant to increase yeild,few agriculturists in a village want to go for mechanization of various process involved in farming. now thwy are in need of automated solutions for processes like seed sowing ,plantation and harvesting.
+
+### 1.1 Question and answer
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/final%20prblm.png?raw=true)
+
+### 1.2 Basic survey and requirements
+![](https://github.com/Shafeen1905/Problem-definition/blob/master/survey.png?raw=true)
