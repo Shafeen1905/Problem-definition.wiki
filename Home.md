@@ -6,3 +6,7 @@
 
 ### 1.2 Basic survey and requirements
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/survey.png?raw=true)
+
+### 1.3 clients objectives
+![](https://github.com/Shafeen1905/Problem-definition/blob/master/client.png?raw=true)
+### 1.4 identifying constraints
