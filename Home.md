@@ -15,3 +15,4 @@
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/funtions.png?raw=true)
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/IMG20200213123749.jpg?raw=true)
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/IMG20200212213751.jpg?raw=true)
+![](https://github.com/Shafeen1905/Problem-definition/blob/master/pngggg.jpg?raw=true)
