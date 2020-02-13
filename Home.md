@@ -11,3 +11,5 @@
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/client.png?raw=true)
 ### 1.4 identifying constraints
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/constraint.png?raw=true)
+### 1.5 Establish Functions
+
