@@ -13,6 +13,9 @@
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/constraint.png?raw=true)
 ### 1.5 Establish Functions
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/funtions.png?raw=true)
+
+# designs
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/IMG20200213123749.jpg?raw=true)
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/IMG20200212213751.jpg?raw=true)
 ![](https://github.com/Shafeen1905/Problem-definition/blob/master/pngggg.jpg?raw=true)
+![](https://github.com/Shafeen1905/Problem-definition/blob/master/Screenshot_2020-02-13-12-57-57-60.png?raw=true)
